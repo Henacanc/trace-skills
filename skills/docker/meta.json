@@ -1,0 +1,4 @@
+{
+  "version": "1.0.0",
+  "description": "Pinned, multi-stage, non-root images with no secrets baked in; careful with prune and volumes."
+}

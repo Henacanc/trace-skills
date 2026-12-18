@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "docker",
+      "version": "1.0.0",
+      "description": "Pinned, multi-stage, non-root images with no secrets baked in; careful with prune and volumes.",
+      "files": [
+        {
+          "path": "CLAUDE.md",
+          "sha256": "74a40a6b11fe33378f725d8647a5d5a06cafecbf1aa898cbd218d2476b703092",
+          "size": 3291
+        },
+        {
+          "path": "dockerfile-review.md",
+          "sha256": "8b797c9d0340c7d1a85c669d155fbe297ac65da24c6d80969af25b42b865da8a",
+          "size": 565
+        }
+      ]
+    },
+    {
+      "name": "git-workflow",
+      "version": "1.0.0",
+      "description": "Small reviewed commits, no force-push to shared branches, secrets checked before every commit.",
+      "files": [
+        {
+          "path": "CLAUDE.md",
+          "sha256": "b84e7d10919492f8c2e02c2e9a500f9275dcb53a982d73257114f9d358603406",
+          "size": 3094
+        }
+      ]
+    },
+    {
+      "name": "postgres",
+      "version": "1.0.0",
+      "description": "Safe migrations, parameterized queries, constraints and row-level security for PostgreSQL.",
+      "files": [
+        {
+          "path": "CLAUDE.md",
+          "sha256": "4a6a1692e15cb82a487326e18a23fa769e84626201240ceee0b2481639dffb8b",
+          "size": 3822
+        },
+        {
+          "path": "migration-checklist.md",
+          "sha256": "f515632c3195a8b1602d4fbc15e6cfef0ecc35049d23d1a0bfa7e9dcfb28a498",
+          "size": 854
+        }
+      ]
+    }
+  ]
+}

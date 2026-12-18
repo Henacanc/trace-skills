@@ -1,0 +1,4 @@
+{
+  "version": "1.0.0",
+  "description": "Small reviewed commits, no force-push to shared branches, secrets checked before every commit."
+}
